@@ -55,6 +55,12 @@ papers:
     pdf: files/algorithmic-schanuel25.pdf
     doi: https://doi.org/10.1007/978-3-031-97439-7_5
 
+  - title: A Trichotomy for Monadic Theories of Linear Recurrence Sequences
+    authors: T. Karimov, J. Nieuwveld, J. Ouaknine
+    venue: Submitted
+    year: 2025
+    pdf: files/A_Trichotomy_for_Expansions_of_MSO_Theories_with_Dynamic_Predicates.pdf
+
   - title: Twisted Rational Zeros of Linear Recurrence Sequences
     authors: Y. Bilu, F. Luca, J. Nieuwveld, J. Ouaknine, J. Worrell
     venue: Journal of the London Mathematical Society 111(3)
